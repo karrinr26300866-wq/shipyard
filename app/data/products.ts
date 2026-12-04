@@ -5,7 +5,7 @@ export interface Product {
   tagline: string;
   price: number;
   category: "Sneakers" | "Audio" | "Wearables" | "Gadgets";
-  emoji: string;
+  image: string;
   accent: string; // card art background color
   description: string;
   specs: string[];
@@ -18,7 +18,7 @@ export const products: Product[] = [
     tagline: "Everyday running sneakers built for long miles.",
     price: 129,
     category: "Sneakers",
-    emoji: "👟",
+    image: "/products/wave-runner.svg",
     accent: "#6c8cff",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
@@ -30,7 +30,7 @@ export const products: Product[] = [
     tagline: "Wireless earbuds with deep, clean bass.",
     price: 89,
     category: "Audio",
-    emoji: "🎧",
+    image: "/products/pulse-buds.svg",
     accent: "#a06cff",
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
