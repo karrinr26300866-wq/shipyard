@@ -18,7 +18,7 @@ export const products: Product[] = [
     tagline: "Everyday running sneakers built for long miles.",
     price: 129,
     category: "Sneakers",
-    image: "/products/wave-runner.svg",
+    image: "/shipyard/products/wave-runner.svg",
     accent: "#6c8cff",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
@@ -30,7 +30,7 @@ export const products: Product[] = [
     tagline: "Wireless earbuds with deep, clean bass.",
     price: 89,
     category: "Audio",
-    image: "/products/pulse-buds.svg",
+    image: "/shipyard/products/pulse-buds.svg",
     accent: "#a06cff",
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",

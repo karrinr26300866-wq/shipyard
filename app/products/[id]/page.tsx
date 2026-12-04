@@ -59,6 +59,7 @@ export default async function ProductPage({ params }: ProductRouteProps) {
             height={675}
             className="detail-img"
             sizes="(max-width: 800px) 100vw, 50vw"
+            preload
           />
         </div>
         <div className="detail-body">
